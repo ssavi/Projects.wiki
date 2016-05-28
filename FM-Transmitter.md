@@ -47,7 +47,9 @@ i.	2N3904 NPN Transistor   (2)
      
  
 Circuit Schematic Diagram:  Below we have tried to plot a Circuit Schematic Diagram of our FM Circuit.
-Image : http://imgh.us/Capture_205.jpg
+Image : 
+
+![](http://imgh.us/Capture_205.jpg)
 
 
 
